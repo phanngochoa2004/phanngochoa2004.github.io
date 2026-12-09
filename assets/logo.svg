@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 64" fill="none" role="img" aria-label="Phan Ngoc Hoa Logo">
+  <defs>
+    <linearGradient id="phGrad" x1="4" y1="4" x2="60" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="55%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+    <linearGradient id="phGlow" x1="12" y1="12" x2="52" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Hexagonal / Tech Shield Frame -->
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="#0B1120" stroke="url(#phGrad)" stroke-width="2"/>
+  <rect x="8" y="8" width="48" height="48" rx="10" fill="url(#phGlow)"/>
+
+  <!-- Subtle LiDAR Corner Brackets -->
+  <path d="M13 19V13H19" stroke="#38BDF8" stroke-width="1.5" stroke-linecap="round" opacity="0.75"/>
+  <path d="M51 45V51H45" stroke="#6366F1" stroke-width="1.5" stroke-linecap="round" opacity="0.75"/>
+
+  <!-- Geometric Monogram: P + H fused with neural node -->
+  <!-- P stem & bowl -->
+  <path d="M17 45V19H27.5C32.2 19 35 21.6 35 25.8C35 30 32.2 32.6 27.5 32.6H22" stroke="#F8FAFC" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- H right stem & crossbar -->
+  <path d="M35 32.6H46.5" stroke="url(#phGrad)" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M46.5 19V45" stroke="#F8FAFC" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M35 32.6V45" stroke="url(#phGrad)" stroke-width="3.2" stroke-linecap="round"/>
+
+  <!-- Neural / LiDAR Accent Node -->
+  <circle cx="46.5" cy="19" r="2.8" fill="#22D3EE"/>
+  <circle cx="17" cy="45" r="2.4" fill="#3B82F6"/>
+
+  <!-- Wordmark -->
+  <text x="74" y="31" fill="#F8FAFC" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="18" font-weight="700" letter-spacing="0.4">PHAN NGOC HOA</text>
+  <text x="74" y="47" fill="#94A3B8" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5" font-weight="500" letter-spacing="1.6">AI · DATA · SOFTWARE</text>
+</svg>

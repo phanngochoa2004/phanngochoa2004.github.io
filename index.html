@@ -1,525 +1,445 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="en" data-theme="light">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Phan Ngoc Hoa | Portfolio</title>
-    <link rel="icon" href="favicon.png" type="image/png">
-    <meta name="description" content="Portfolio of Phan Ngoc Hoa, a Computer Science graduate with projects in federated learning, embedded systems, and backend engineering.">
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <script src="lang.js"></script>
-    <script type="module" src="https://unpkg.com/@splinetool/viewer/build/spline-viewer.js"></script>
-
-    <script type="importmap">
-        {
-            "imports": {
-                "three": "https://unpkg.com/three@0.168.0/build/three.module.js",
-                "three/addons/": "https://unpkg.com/three@0.168.0/examples/jsm/",
-                "gsap": "https://unpkg.com/gsap@3.12.7/index.js"
-            }
-        }
-    </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Phan Ngoc Hoa — AI &amp; Data Engineer</title>
+  <meta name="description" content="Portfolio of Phan Ngoc Hoa — AI & Data Engineer (HCMUT Computer Science, Vingroup AI20K Fellow) with production Backend Microservices and Automotive Embedded background." />
+  <meta property="og:title" content="Phan Ngoc Hoa — AI & Data Engineer" />
+  <meta property="og:description" content="Data-Centric AI · Computer Vision · Distributed ML Systems · Vingroup AI20K & FPT Software." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
 </head>
-
 <body>
-    <div class="fixed-gradient"></div>
-    <header>
-        <div class="header-container">
-            <nav id="main-nav">
-                <ul>
-                    <li><a href="#home" data-i18n="nav.home">Home</a></li>
-                    <li><a href="#about" data-i18n="nav.about">About</a></li>
-                    <li><a href="#experience" data-i18n="nav.experience">Experience</a></li>
-                    <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
-                    <li><a href="#skills" data-i18n="nav.skills">Skills</a></li>
-                </ul>
-            </nav>
-            <div class="header-actions">
-                <button id="lang-toggle" class="theme-toggle" aria-label="Toggle language" style="font-size: 1rem; font-weight: bold; width: 30px; margin-right: 10px;">EN</button>
-                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme"><i class="fas fa-sun"></i></button>
-                <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Open menu"><i class="fas fa-bars"></i></button>
-            </div>
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Phan Ngoc Hoa Home">
+        <img src="assets/favicon.svg" alt="PH Logo" class="brand-mark" width="36" height="36" />
+        <div class="brand-text">
+          <span class="brand-name">PHAN NGOC HOA</span>
+          <span class="brand-sub">AI &amp; DATA ENGINEER</span>
         </div>
-    </header>
+      </a>
 
-    <main>
-        <!-- Hero Section -->
-        <section id="home" class="hero reveal">
-            <div class="hero-content">
-                <h2 class="hero-subtitle" data-i18n="hero.subtitle">Welcome to my portfolio</h2>
-                <h1 class="hero-title" data-i18n="hero.title">Hi, I'm Phan Ngoc Hoa</h1>
-                <!-- <div class="hero-roles">
-                    <span class="typing-text"></span><span class="cursor"></span>
-                </div> -->
-                <p data-i18n="hero.desc" style="color: var(--text-muted); max-width: 600px; font-size: 1.1rem; margin-bottom: 2rem;">
-                    A passionate engineer bridging the gap between hardware and software. Specializing in embedded
-                    systems and modern backend architectures.
-                </p>
-                <div class="hero-contact">
-                    <a href="mailto:phanngochoa2004@gmail.com" class="btn btn-primary">
-                        <i class="fas fa-paper-plane"></i> <span data-i18n="hero.contact">Contact Me</span>
-                    </a>
-                    <a href="https://github.com/ngochoaphan2004" target="_blank" class="btn btn-secondary">
-                        <i class="fab fa-github"></i> GitHub
-                    </a>
-                </div>
-            </div>
-            <div class="hero-model" id="hero-model-container">
-                <div id="character-canvas"
-                    style="width: 100%; height: 100%; min-height: 500px; display: flex; align-items: center; justify-content: center;">
-                </div>
-            </div>
-        </section>
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#showreel">Showreel</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
 
-        <!-- About / Education & Awards -->
-        <section id="about">
-            <h2 class="section-title reveal" data-i18n="about.title">Background</h2>
-            <div class="info-grid">
-                <!-- Education -->
-                <div class="glass-card reveal">
-                    <h3 class="card-title" data-i18n="about.edu.uni">Ho Chi Minh City University of Technology (HCMUT) - VNUHCM</h3>
-                    <h4 class="card-subtitle" data-i18n="about.edu.deg">Bachelor of Computer Science</h4>
-                    <div class="card-date">
-                        <i class="far fa-calendar-alt"></i> <span data-i18n="about.edu.date">Started October 2022</span>
-                    </div>
-                    <div class="card-meta">
-                        <strong data-i18n="about.edu.loc">Location:</strong> <span data-i18n="about.edu.loc_val">Ho Chi Minh City, Viet Nam</span> <br>
-                        <strong data-i18n="about.edu.gpa">GPA:</strong> 3.3
-                    </div>
-                </div>
-                <!-- Awards -->
-                <div class="glass-card reveal" style="transition-delay: 0.1s;">
-                    <h3 class="card-title" data-i18n="about.awd.title">Honors and Awards</h3>
-                    <h4 class="card-subtitle" data-i18n="about.awd.sub">Provincial Physics Contest</h4>
-                    <div class="card-date">
-                        <i class="fas fa-medal"></i> <span data-i18n="about.awd.place">Second Place</span>
-                    </div>
-                    <div class="card-meta">
-                        <strong>Location:</strong> <span data-i18n="about.awd.loc">Dong Nai</span>
-                    </div>
-                </div>
-            </div>
-        </section>
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle Light/Dark Mode" title="Toggle theme">
+          <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <a href="assets/Phan_Ngoc_Hoa_CV.pdf" target="_blank" rel="noopener" class="btn btn-primary btn-sm nav-cv-btn">
+          <span class="cv-label-full">Download CV</span>
+          <span class="cv-label-short">CV</span>
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+        </a>
+        <button class="icon-btn mobile-menu-btn" id="mobileMenuBtn" aria-label="Open Menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
 
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <canvas id="heroCanvas" class="hero-canvas" aria-hidden="true"></canvas>
+      <div class="hero-vignette" aria-hidden="true"></div>
 
-        <!-- Experience Section -->
-        <section id="experience">
-            <h2 class="section-title reveal" data-i18n="exp.title">Experience</h2>
-            <div class="timeline reveal">
-                <div class="timeline-item left">
-                    <div class="timeline-content">
-                        <h3 data-i18n="exp.fpt.title">FPT Software Ho Chi Minh</h3>
-                        <h4 data-i18n="exp.fpt.role">Back-End Developer (Intern)</h4>
-                        <div class="date"><i class="far fa-calendar-alt"></i> <span data-i18n="exp.fpt.date">May 2025 – July 2025</span></div>
-                        <p><strong data-i18n="exp.fpt.proj">Blood Test Management System</strong></p>
-                        <ul>
-                            <li data-i18n="exp.fpt.desc1">Designed and implemented a microservices-based backend utilizing REST APIs and
-                                independent databases for data isolation.</li>
-                            <li data-i18n="exp.fpt.desc2">Engineered high-performance gRPC endpoints and created comprehensive API documentation
-                                with Swagger/OpenAPI.</li>
-                            <li data-i18n="exp.fpt.desc3">Implemented a Message Broker for asynchronous data transfer, decoupling systems and
-                                ensuring fault tolerance.</li>
-                            <li data-i18n="exp.fpt.desc4">Participated in Agile Scrum workflows to design system architectures using Use Case
-                                diagrams and ERDs.</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Projects Section -->
-        <section id="projects">
-            <h2 class="section-title reveal" data-i18n="proj.title">Featured Projects</h2>
-            <div class="projects-grid">
-
-                <!-- Project 1 -->
-                <div class="project-card project-featured reveal" style="transition-delay: 0.1s;">
-                    <div class="project-content">
-                        <div class="project-type" data-i18n="proj.type.fs">Research / Machine Learning</div>
-                        <h3 class="project-title" data-i18n="proj1.title">Decentralized Federated Learning in Financial Systems</h3>
-                        <div class="project-date" data-i18n="proj1.date">August 2025 – June 2026 | Graduation Project</div>
-                        <div class="project-desc">
-                            <span data-i18n="proj1.desc">Our team developed DFedADP, an adaptive aggregation algorithm for training fraud detection models across peers without a central server or sharing raw transaction data.</span>
-                            <strong data-i18n="proj1.award">Awarded Excellent Graduation Thesis (Score: 9.85/10)</strong> <span data-i18n="proj1.award2">and a paper accepted at</span> <strong data-i18n="proj1.award3">IAAA 2026 International Conference</strong>.
-                            <ul>
-                                <li data-i18n="proj1.d1">My contribution: Researched aggregation methods and evaluated DFedADP in Python using P2PFL under different data distributions.</li>
-                                <li data-i18n="proj1.d2">Method: Used gradient tracking to estimate the network update direction, then used cosine similarity and Gompertz weighting to reduce the influence of misaligned updates.</li>
-                                <li data-i18n="proj1.d3">Results: 80.55% accuracy on MNIST in the strongest tested non-IID setting (Dirichlet concentration 0.1); approximately 0.38 F1 and 0.60 recall on credit card fraud detection. Communication cost was about 28.5 MB per node per round.</li>
-                            </ul>
-                        </div>
-                        <div class="project-tech">
-                            <span>Python</span>
-                            <span>P2PFL</span>
-                            <span>Federated Learning</span>
-                            <span>Gradient Tracking</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/DATN-252" target="_blank">
-                                <i class="fab fa-github"></i> <span data-i18n="proj.repo">Repository</span>
-                            </a>
-                            <a href="IAAA2026_Adaptive_Aggregation_DFL%20.pdf" target="_blank" rel="noopener">
-                                <i class="fas fa-file-pdf"></i> <span data-i18n="proj.article">Conference paper (PDF)</span>
-                            </a>
-                            <a href="HK252_08_DATN_Finish_2211093_2211129_2211101_2211133.pdf" target="_blank" rel="noopener">
-                                <i class="fas fa-file-pdf"></i> <span data-i18n="proj.thesis">Thesis report (PDF)</span>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 2 -->
-                <div class="project-card reveal">
-                    <div class="project-content">
-                        <div class="project-type" data-i18n="proj.type.emb">Embedded Systems</div>
-                        <h3 class="project-title" data-i18n="proj2.title">Automotive Head-Up Display (CHUD)</h3>
-                        <div class="project-date" data-i18n="proj2.date">April 2026 – June 2026 | Personal Project</div>
-                        <div class="project-desc">
-                            <span data-i18n="proj2.desc">Designed an embedded HUD for vehicles reading real-time telemetries (Speed, RPM, battery)
-                            via OBD-II and rendering on an LCD.</span>
-                            <ul>
-                                <li data-i18n="proj2.d1">Architected FreeRTOS dual-core tasking (Core 1: CAN Bus polling, Core 0: 60 FPS LVGL
-                                    UI).</li>
-                                <li data-i18n="proj2.d2">Developed OBD-II parser and programmed the ESP32 RISC-V co-processor for ultra-low
-                                    power deep-sleep cycles.</li>
-                                <li data-i18n="proj2.d3">Integrated hardware calibration with ambient light sensors for dynamic backlight
-                                    adjustment.</li>
-                            </ul>
-                        </div>
-                        <div class="project-tech">
-                            <span>ESP-IDF</span>
-                            <span>FreeRTOS</span>
-                            <span>C</span>
-                            <span>LVGL</span>
-                            <span>CAN Bus</span>
-                            <span>OBD-II</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/ngochoaphan2004/CHUD" target="_blank">
-                                <i class="fab fa-github"></i> <span data-i18n="proj.repo">Repository</span>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-
-                <!-- Project 3 -->
-                <div class="project-card reveal" style="transition-delay: 0.2s;">
-                    <div class="project-content">
-                        <div class="project-type" data-i18n="proj.type.bd">Big Data / NLP</div>
-                        <h3 class="project-title" data-i18n="proj3.title">Latent Semantic Analysis on Wikipedia</h3>
-                        <div class="project-date" data-i18n="proj3.date">Big Data Processing Project</div>
-                        <div class="project-desc">
-                            <span data-i18n="proj3.desc">Built a scalable data pipeline using PySpark and HDFS to perform Latent Semantic Analysis
-                            (LSA) on the entire English Wikipedia dump.</span>
-                            <ul>
-                                <li data-i18n="proj3.d1">Processed massive uncompressed XML dumps via <code>spark-xml</code> on distributed
-                                    nodes.</li>
-                                <li data-i18n="proj3.d2">Generated semantic document embeddings, term embeddings, and extracted top latent
-                                    topics from millions of articles.</li>
-                                <li data-i18n="proj3.d3">Configured seamless integration between Windows environments and WSL-based HDFS
-                                    clusters.</li>
-                            </ul>
-                        </div>
-                        <div class="project-tech">
-                            <span>Python</span>
-                            <span>PySpark</span>
-                            <span>HDFS</span>
-                            <span>NLP</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/ngochoaphan2004/big_data_wiki" target="_blank">
-                                <i class="fab fa-github"></i> <span data-i18n="proj.repo">Repository</span>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 4 -->
-                <div class="project-card reveal" style="transition-delay: 0.3s;">
-                    <div class="project-content">
-                        <div class="project-type" data-i18n="proj.type.ds">Data Science / ML</div>
-                        <h3 class="project-title" data-i18n="proj4.title">Los Angeles Crime Data Mining</h3>
-                        <div class="project-date" data-i18n="proj4.date">Data Mining Project</div>
-                        <div class="project-desc">
-                            <span data-i18n="proj4.desc">Applied advanced data mining techniques to analyze and classify crime data from Los Angeles.</span>
-                            <ul>
-                                <li data-i18n="proj4.d1">Performed rigorous data preprocessing and outlier handling on large-scale crime
-                                    datasets.</li>
-                                <li data-i18n="proj4.d2">Utilized the Apriori algorithm to discover frequent itemsets and complex association
-                                    rules between crime categories, areas, and premises.</li>
-                                <li data-i18n="proj4.d3">Trained predictive models (Decision Trees, Naive Bayes) with hyperparameter tuning to
-                                    forecast crime occurrences based on spatiotemporal features.</li>
-                            </ul>
-                        </div>
-                        <div class="project-tech">
-                            <span>Python</span>
-                            <span>Scikit-Learn</span>
-                            <span>Pandas</span>
-                            <span>Data Mining</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/ngochoaphan2004/DataMining_L01_Nhom11" target="_blank">
-                                <i class="fab fa-github"></i> <span data-i18n="proj.repo">Repository</span>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-        </section>
-        <!-- Skills Section -->
-        <section id="skills">
-            <h2 class="section-title reveal" data-i18n="skills.title">Technical Skills</h2>
-            <div class="skills-container reveal">
-                <!-- Category 1 -->
-                <div class="skill-category">
-                    <h3 data-i18n="skills.lang"><i class="fas fa-code"></i> Languages</h3>
-                    <div class="skill-list">
-                        <span class="skill-tag">C/C++</span>
-                        <span class="skill-tag">Python</span>
-                        <span class="skill-tag">Java</span>
-                        <span class="skill-tag">JavaScript</span>
-                    </div>
-                </div>
-                <!-- Category 2 -->
-                <div class="skill-category">
-                    <h3 data-i18n="skills.emb"><i class="fas fa-microchip"></i> Embedded & IoT</h3>
-                    <div class="skill-list">
-                        <span class="skill-tag">ESP-IDF</span>
-                        <span class="skill-tag">FreeRTOS</span>
-                        <span class="skill-tag">LVGL</span>
-                        <span class="skill-tag">CAN Bus</span>
-                        <span class="skill-tag">OBD-II</span>
-                        <span class="skill-tag">I2C</span>
-                    </div>
-                </div>
-                <!-- Category 3 -->
-                <div class="skill-category">
-                    <h3 data-i18n="skills.web"><i class="fas fa-server"></i> Web & Backend</h3>
-                    <div class="skill-list">
-                        <span class="skill-tag">Java Spring Boot</span>
-                        <span class="skill-tag">React.js</span>
-                        <span class="skill-tag">Next.js</span>
-                        <span class="skill-tag">HTML/CSS</span>
-                        <span class="skill-tag">Tailwind CSS</span>
-                    </div>
-                </div>
-                <!-- Category 4 -->
-                <div class="skill-category">
-                    <h3 data-i18n="skills.db"><i class="fas fa-database"></i> Database & Cloud</h3>
-                    <div class="skill-list">
-                        <span class="skill-tag">MySQL</span>
-                        <span class="skill-tag">PostgreSQL</span>
-                        <span class="skill-tag">MSSQL</span>
-                        <span class="skill-tag">Kafka</span>
-                        <span class="skill-tag">gRPC</span>
-                    </div>
-                </div>
-                <!-- Category 5 -->
-                <div class="skill-category">
-                    <h3 data-i18n="skills.tools"><i class="fas fa-tools"></i> Tools</h3>
-                    <div class="skill-list">
-                        <span class="skill-tag">Git/GitHub</span>
-                        <span class="skill-tag">Docker</span>
-                        <span class="skill-tag">Swagger</span>
-                        <span class="skill-tag">Postman</span>
-                        <span class="skill-tag">Figma</span>
-                        <span class="skill-tag">LaTeX</span>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-    </main>
-
-    <footer>
-        <div class="footer-socials">
-            <a href="https://github.com/ngochoaphan2004" target="_blank" title="GitHub"><i
-                    class="fab fa-github"></i></a>
-            <a href="mailto:phanngochoa2004@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
-            <a href="tel:0339961558" title="Phone: 033 996 1558"><i class="fas fa-phone"></i></a>
+      <div class="container hero-content">
+        <div class="status-pill reveal">
+          <span class="pulse-dot"></span>
+          <span>Open to AI / ML &amp; Data Engineering Roles (Fresher / New Grad)</span>
         </div>
-        <p data-i18n="footer.text">&copy; 2026 Phan Ngoc Hoa. Built with HTML, CSS, and JS.</p>
-    </footer>
 
-    <script src="script.js"></script>
+        <h1 class="hero-title reveal">
+          Building <span class="gradient-text">Data-Centric AI</span> &amp;<br />
+          Production ML Pipelines.
+        </h1>
 
-    <script src="modelData.js"></script>
-    <script src="envData.js"></script>
-    <script type="module">
-        import * as THREE from 'three';
-        import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
-        import { DRACOLoader } from 'three/addons/loaders/DRACOLoader.js';
-        import { RGBELoader } from 'three/addons/loaders/RGBELoader.js';
-        import gsap from 'gsap';
+        <p class="hero-desc reveal">
+          <strong>AI &amp; Data Engineer</strong> graduating in Computer Science from <strong>HCMUT (VNUHCM)</strong> &amp; <strong>Vingroup AI20K Fellow</strong> — focused on multi-sensor computer vision, automated dataset QA, and privacy-preserving federated learning, backed by production <strong>Backend Microservices</strong> (FPT Software) and <strong>Automotive Embedded</strong> systems experience.
+        </p>
 
-        // Initialize Scene
-        const container = document.getElementById('character-canvas');
-        if (container) {
-            let rect = container.getBoundingClientRect();
-            const aspect = rect.width / rect.height;
+        <div class="hero-cta reveal">
+          <a href="#experience" class="btn btn-primary">Explore Experience</a>
+          <a href="#projects" class="btn btn-secondary">Case Studies</a>
+          <div class="hero-quick-links">
+            <a href="https://github.com/phanngochoa2004" target="_blank" rel="noopener" class="quick-link">GitHub ↗</a>
+            <a href="https://www.linkedin.com/in/hoaphan2004/" target="_blank" rel="noopener" class="quick-link">LinkedIn ↗</a>
+            <a href="mailto:phanngochoa2004@gmail.com" class="quick-link">Email ↗</a>
+          </div>
+        </div>
 
-            const scene = new THREE.Scene();
+        <div class="metrics-strip reveal">
+          <div class="metric-box">
+            <span class="metric-value">10K / 70K</span>
+            <span class="metric-label">High-Entropy BDD100K Curated</span>
+          </div>
+          <div class="metric-box">
+            <span class="metric-value">2D · 3D · DMS</span>
+            <span class="metric-label">Multi-Sensor Perception &amp; HITL QA</span>
+          </div>
+          <div class="metric-box">
+            <span class="metric-value">~0.60 Recall</span>
+            <span class="metric-label">Imbalanced Card Fraud (&lt;1% Positive)</span>
+          </div>
+          <div class="metric-box">
+            <span class="metric-value">3.3 / 4.0</span>
+            <span class="metric-label">HCMUT CS GPA · TOEIC 705</span>
+          </div>
+        </div>
+      </div>
+    </section>
 
-            const renderer = new THREE.WebGLRenderer({ alpha: true, antialias: window.devicePixelRatio < 2 });
-            renderer.setSize(rect.width, rect.height);
-            renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
-            renderer.outputColorSpace = THREE.SRGBColorSpace;
-            renderer.toneMapping = THREE.ACESFilmicToneMapping;
-            renderer.toneMappingExposure = 1;
-            container.appendChild(renderer.domElement);
+    <!-- 01 / Industry Experience (Moved up for 10-second HR scan) -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">01 / INDUSTRY EXPERIENCE</span>
+          <h2>Production AI Pipelines &amp; Backend Systems</h2>
+          <p>Hands-on engineering in autonomous driving data governance and enterprise microservices.</p>
+        </div>
 
-            const camera = new THREE.PerspectiveCamera(14.5, aspect, 0.1, 1000);
-            camera.position.set(0, 14, 35);
-            camera.lookAt(0, 10, 0);
-            camera.zoom = 0.9;
-            camera.updateProjectionMatrix();
+        <div class="timeline">
+          <article class="exp-card reveal">
+            <div class="exp-meta">
+              <span class="exp-date">Sep 2026 — Dec 2026</span>
+              <span class="exp-loc">Vingroup / VinUni · Ha Noi</span>
+            </div>
+            <div class="exp-body">
+              <h3>Data &amp; AI Engineer Trainee — Autonomous Driving &amp; Data-Centric AI</h3>
+              <p class="exp-org">Vingroup AI Talent Program (AI20K Build Phase · Cohort 4)</p>
+              <ul class="exp-list">
+                <li><strong>Active Sampling &amp; Perception Training:</strong> Engineered a NumPy Active/Coreset Sampling pipeline to curate <strong>10,000 high-entropy frames from 70,000 BDD100K images</strong>, mitigating class imbalance and frame redundancy for multi-GPU <strong>YOLO11m</strong> and <strong>RT-DETRv2</strong> training.</li>
+                <li><strong>Backend HITL Benchmarking &amp; Multi-Sensor QA:</strong> Built a CVAT Human-in-the-Loop evaluation service (<strong>FastAPI</strong>, <strong>PostgreSQL</strong>, Hungarian matching) auditing AI Error Profiles, Automation Bias, and <strong>Cohen's κ</strong> across 2D road elements, 50-keypoint <strong>DMS/OMS (EAR/PERCLOS)</strong>, and <strong>PointPillars 3D LiDAR cuboids</strong> (4×4 Camera–LiDAR projection).</li>
+                <li><strong>Data Pipeline &amp; Release Governance:</strong> Automated ETL validation gates using <strong>Datumaro</strong>, <strong>FiftyOne</strong>, and <strong>DVC</strong> for clip-level group splitting (leakage prevention), lossless COCO/YOLO round-trip checks, SHA256 manifests, and PII anonymization audits.</li>
+              </ul>
+              <div class="tag-row">
+                <span>Python</span><span>PyTorch</span><span>YOLO11m</span><span>RT-DETRv2</span><span>PointPillars</span><span>FastAPI</span><span>PostgreSQL</span><span>CVAT</span><span>FiftyOne</span><span>Datumaro</span><span>DVC</span><span>Docker</span>
+              </div>
+            </div>
+          </article>
 
-            // Lighting setup
-            const directionalLight = new THREE.DirectionalLight(0x87cefa, 0);
-            directionalLight.position.set(-0.47, -0.32, -1);
-            scene.add(directionalLight);
-            
-            const pointLight = new THREE.PointLight(0x87cefa, 0, 100, 3);
-            pointLight.position.set(3, 12, 4);
-            scene.add(pointLight);
+          <article class="exp-card reveal">
+            <div class="exp-meta">
+              <span class="exp-date">May 2025 — Aug 2025</span>
+              <span class="exp-loc">FPT Software · Ho Chi Minh City</span>
+            </div>
+            <div class="exp-body">
+              <h3>Back-End Developer (Internship) — Blood Test Management System</h3>
+              <p class="exp-org">FPT Software Ho Chi Minh</p>
+              <ul class="exp-list">
+                <li><strong>Microservices Architecture:</strong> Designed and implemented a backend system with <strong>3 autonomous Spring Boot services</strong> (Patient Management, User Management, Result Reporting) with isolated relational databases, Use Case diagrams, and ERDs in weekly Agile Scrum sprints.</li>
+                <li><strong>API &amp; Low-Latency Internal RPC:</strong> Authored RESTful APIs documented via <strong>Swagger/OpenAPI</strong> for frontend integration and engineered internal <strong>gRPC</strong> endpoints between the Test Order service and downstream modules to reduce serialization overhead.</li>
+                <li><strong>Asynchronous Event-Driven Messaging:</strong> Integrated a <strong>Message Broker</strong> to decouple cross-service result reporting workflows and improve fault tolerance under service restarts.</li>
+              </ul>
+              <div class="tag-row">
+                <span>Java Spring Boot</span><span>Microservices</span><span>RESTful APIs</span><span>Swagger / OpenAPI</span><span>gRPC</span><span>Message Broker</span><span>SQL</span><span>Agile Scrum</span><span>Git</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
 
-            // Environment Map
-            new RGBELoader().load(window.ENV_DATA, (texture) => {
-                texture.mapping = THREE.EquirectangularReflectionMapping;
-                scene.environment = texture;
-                scene.environmentIntensity = 0;
-                scene.environmentRotation.set(5.76, 85.85, 1);
-            });
+    <!-- 02 / Featured Projects & Technical Case Studies (3 balanced verifiable cards — zero orphan grid) -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div class="section-header">
+            <span class="eyebrow">02 / TECHNICAL CASE STUDIES</span>
+            <h2>Featured Engineering Work</h2>
+          </div>
+          <div class="filter-bar" role="tablist" aria-label="Filter projects by domain">
+            <button class="filter-btn active" data-filter="all">All (3)</button>
+            <button class="filter-btn" data-filter="ai">AI &amp; Data</button>
+            <button class="filter-btn" data-filter="systems">Backend &amp; Embedded</button>
+          </div>
+        </div>
 
-            // Model Loading
-            const loader = new GLTFLoader();
-            const dracoLoader = new DRACOLoader();
-            dracoLoader.setDecoderPath('https://www.gstatic.com/draco/versioned/decoders/1.5.6/');
-            loader.setDRACOLoader(dracoLoader);
+        <div class="bento-grid">
+          <!-- Featured Wide Card: DFedADP (4-pillar Engineering Rewrite) -->
+          <article class="project-card project-wide reveal" data-category="ai systems">
+            <div class="project-top">
+              <span class="project-badge badge-indigo">Graduation Capstone · Team of 4 (ML &amp; Aggregation Lead)</span>
+              <div class="project-links">
+                <a href="https://github.com/DATN-252" target="_blank" rel="noopener">GitHub ↗</a>
+                <a href="https://tinyurl.com/DFedADP" target="_blank" rel="noopener">Paper &amp; Report ↗</a>
+              </div>
+            </div>
+            <h3>Decentralized Federated Adaptive Weighting for Financial Fraud Detection (DFedADP)</h3>
 
-            let headBone = null;
-            let screenLight = null;
-            let mixer = null;
-            let characterModel = null;
+            <div class="case-pillars">
+              <p><strong>Problem:</strong> Banks cannot centralize raw transaction logs due to privacy compliance, yet standard FedAvg degrades sharply under extreme Non-IID partitions and severe class imbalance (&lt;1% fraud) while creating a single point of failure.</p>
+              <p><strong>Architecture &amp; Trade-offs:</strong> Built a server-less P2PFL framework combining decentralized <em>Gradient Tracking</em>, <em>Cosine Similarity</em>, and <em>Gompertz weighting</em> with local <em>Focal Loss</em>, integrated into a full-stack banking simulator (Java Spring Boot + Next.js modeling HSBC/OCB). Traded higher per-node communication (<code>~28.5 MB/node</code>) to eliminate central server bottlenecks and stabilize skewed client convergence.</p>
+            </div>
 
-            loader.load(window.MODEL_DATA, (gltf) => {
-                characterModel = gltf.scene;
-                scene.add(characterModel);
+            <div class="project-highlights">
+              <div><strong>~0.60 Recall · ~0.38 F1</strong><span>Target Task: Imbalanced Card Fraud (Privacy-Preserving)</span></div>
+              <div><strong>80.55% (+39–69%)</strong><span>Stress-Test: Extreme Non-IID Dirichlet MNIST</span></div>
+              <div><strong>~28.5 MB / node</strong><span>Measured P2P Communication Overhead</span></div>
+            </div>
 
-                // Optimizations
-                characterModel.traverse((child) => {
-                    if (child.name === 'Plane004' || child.name === 'screenlight') child.visible = false;
-                    if (child.isMesh) {
-                        child.castShadow = false;
-                        child.receiveShadow = false;
-                        child.frustumCulled = true;
-                        if (child.material && !Array.isArray(child.material)) {
-                            child.material.precision = 'mediump';
-                        }
-                    }
-                });
+            <div class="project-footer-row">
+              <div class="tag-row">
+                <span>Python</span><span>PyTorch</span><span>P2PFL</span><span>Gradient Tracking</span><span>Focal Loss</span><span>Java Spring Boot</span><span>Next.js</span><span>TypeScript</span>
+              </div>
+              <button class="btn btn-secondary btn-sm case-modal-btn" data-case="dfedadp">Architecture &amp; Trade-offs →</button>
+            </div>
+          </article>
 
-                characterModel.getObjectByName("footR").position.y = 3.36;
-                characterModel.getObjectByName("footL").position.y = 3.36;
-                characterModel.position.y += 4;
+          <!-- Card 2: Multi-Sensor ADAS Data & HITL QA Pipeline -->
+          <article class="project-card reveal" data-category="ai">
+            <div class="project-top">
+              <span class="project-badge badge-cyan">Vingroup AI20K · NDA · Architecture Deep-Dive</span>
+              <div class="project-links">
+                <a href="#experience">Role Scope ↓</a>
+              </div>
+            </div>
+            <h3>Multi-Sensor ADAS Active Sampling &amp; HITL QA Pipeline</h3>
+            <p class="project-summary">
+              End-to-end perception data engine: NumPy Active/Coreset Sampling (<code>10K/70K</code> BDD100K) for multi-GPU YOLO11m &amp; RT-DETRv2, FastAPI + PostgreSQL CVAT benchmarking (Hungarian matching, Cohen's κ across 2D/3D PointPillars/DMS), and DVC/FiftyOne/Datumaro leak-free release gates.
+            </p>
+            <div class="project-footer-row">
+              <div class="tag-row">
+                <span>PyTorch</span><span>YOLO11m</span><span>PointPillars</span><span>FastAPI</span><span>PostgreSQL</span><span>DVC</span>
+              </div>
+              <button class="btn btn-secondary btn-sm case-modal-btn" data-case="adas">Architecture &amp; Trade-offs →</button>
+            </div>
+          </article>
 
-                headBone = characterModel.getObjectByName("spine006");
-                screenLight = characterModel.getObjectByName("screenlight");
+          <!-- Card 3: Automotive HUD (CHUD) -->
+          <article class="project-card reveal" data-category="systems">
+            <div class="project-top">
+              <span class="project-badge badge-emerald">Personal Project · Automotive Embedded</span>
+              <div class="project-links">
+                <a href="https://github.com/phanngochoa2004/CHUD" target="_blank" rel="noopener">GitHub ↗</a>
+              </div>
+            </div>
+            <h3>Automotive Head-Up Display (CHUD)</h3>
+            <p class="project-summary">
+              Real-time vehicle Head-Up Display reading ECU telemetries (Speed, RPM, coolant temp, battery voltage) via TWAI/CAN Bus &amp; OBD-II onto an LVGL LCD. Offloads battery monitoring to the ESP32 RISC-V ULP co-processor for deep-sleep protection and applies ADC curve-fitting backlight calibration.
+            </p>
+            <div class="project-footer-row">
+              <div class="tag-row">
+                <span>ESP-IDF</span><span>FreeRTOS</span><span>Embedded C</span><span>CAN Bus</span><span>OBD-II</span><span>LVGL</span>
+              </div>
+              <button class="btn btn-secondary btn-sm case-modal-btn" data-case="chud">Architecture &amp; Trade-offs →</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
 
-                // Setup Animations
-                mixer = new THREE.AnimationMixer(characterModel);
-                if (gltf.animations && gltf.animations.length > 0) {
-                    const introClip = THREE.AnimationClip.findByName(gltf.animations, "introAnimation");
-                    if (introClip) {
-                        const introAction = mixer.clipAction(introClip);
-                        introAction.setLoop(THREE.LoopOnce, 1);
-                        introAction.clampWhenFinished = true;
-                        introAction.play();
-                    }
+    <!-- 03 / Video Showreel Section -->
+    <section class="section" id="showreel">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">03 / MOTION SHOWREEL</span>
+          <h2>12-Second Engineering Reel</h2>
+          <p>Programmatic 720p motion-graphics summary of my brand identity, autonomous driving QA pipelines, distributed ML, and automotive HUD.</p>
+        </div>
 
-                    ["key1", "key2", "key5", "key6"].forEach(name => {
-                        const clip = THREE.AnimationClip.findByName(gltf.animations, name);
-                        if (clip) {
-                            const act = mixer.clipAction(clip);
-                            act.play();
-                            act.timeScale = 1.2;
-                        }
-                    });
+        <div class="reel-card reveal">
+          <div class="reel-topbar">
+            <div class="reel-dots">
+              <span></span><span></span><span></span>
+            </div>
+            <span class="reel-filename">phan_ngoc_hoa_showreel_720p.mp4 · 30 FPS · NO WATERMARK</span>
+            <div class="reel-top-actions">
+              <button class="chip-btn" id="reelPlayToggle">Pause</button>
+              <button class="chip-btn" id="reelReplay">Replay</button>
+              <a href="assets/showreel.mp4" download="Phan_Ngoc_Hoa_Showreel.mp4" class="chip-btn chip-accent">Download MP4</a>
+            </div>
+          </div>
 
-                    // Typing bones filtering
-                    const typingClip = THREE.AnimationClip.findByName(gltf.animations, "typing");
-                    if (typingClip) {
-                        const typingBones = ["arm", "hand", "finger", "shoulder"]; // Simplified bone names matching
-                        const filteredTracks = typingClip.tracks.filter(track => typingBones.some(b => track.name.toLowerCase().includes(b)));
-                        const filteredClip = new THREE.AnimationClip("typing_filtered", typingClip.duration, filteredTracks);
-                        const typingAction = mixer.clipAction(filteredClip);
-                        typingAction.play();
-                        typingAction.timeScale = 1.2;
-                    }
+          <div class="reel-video-wrap">
+            <video id="showreelVideo" autoplay muted loop playsinline preload="metadata">
+              <source src="assets/showreel.mp4?v=2" type="video/mp4" />
+              Your browser does not support HTML5 video.
+            </video>
+          </div>
 
-                    setTimeout(() => {
-                        const blink = THREE.AnimationClip.findByName(gltf.animations, "Blink");
-                        if (blink) mixer.clipAction(blink).play().fadeIn(0.5);
+          <div class="reel-chapters">
+            <button class="chapter-btn active" data-time="0"><span>00:00</span> Brand Monogram</button>
+            <button class="chapter-btn" data-time="2.9"><span>00:03</span> Vingroup AI20K LiDAR</button>
+            <button class="chapter-btn" data-time="5.7"><span>00:06</span> FPT &amp; DFedADP</button>
+            <button class="chapter-btn" data-time="8.5"><span>00:08</span> Automotive HUD</button>
+            <button class="chapter-btn" data-time="10.5"><span>00:10</span> Contact CTA</button>
+          </div>
+        </div>
+      </div>
+    </section>
 
-                        // Turn on lights (GSAP equivalent)
-                        gsap.to(scene, { environmentIntensity: 0.64, duration: 2, ease: "power2.inOut" });
-                        gsap.to(directionalLight, { intensity: 1, duration: 2, ease: "power2.inOut" });
-                    }, 2500);
-                }
-            });
+    <!-- 04 / Technical Skills -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">04 / TECHNICAL ARSENAL</span>
+          <h2>Skills &amp; Architecture Stack</h2>
+        </div>
 
-            // Mouse Tracking
-            let mouse = { x: 0, y: 0 };
-            let interpolation = { x: 0.1, y: 0.2 };
+        <div class="skills-grid">
+          <div class="skill-card reveal">
+            <h4>AI, ML &amp; Computer Vision (Primary)</h4>
+            <div class="tag-row">
+              <span>PyTorch</span><span>YOLO11m</span><span>RT-DETRv2</span><span>PointPillars (3D LiDAR)</span><span>OpenCV</span><span>P2PFL</span><span>Federated Learning</span><span>Focal Loss</span><span>Active Learning</span><span>Coreset Selection</span>
+            </div>
+          </div>
 
-            window.addEventListener("mousemove", (event) => {
-                mouse.x = (event.clientX / window.innerWidth) * 2 - 1;
-                mouse.y = -(event.clientY / window.innerHeight) * 2 + 1;
-            });
+          <div class="skill-card reveal">
+            <h4>Data Engineering &amp; ML QA (Primary)</h4>
+            <div class="tag-row">
+              <span>Python</span><span>NumPy</span><span>SQL</span><span>PostgreSQL</span><span>MySQL</span><span>MSSQL</span><span>CVAT (HITL)</span><span>FiftyOne</span><span>Datumaro</span><span>DVC</span><span>ETL Validation</span><span>Cohen's κ</span>
+            </div>
+          </div>
 
-            // Animation Loop
-            const clock = new THREE.Clock();
-            const animate = () => {
-                requestAnimationFrame(animate);
+          <div class="skill-card reveal">
+            <h4>Backend &amp; Distributed Systems</h4>
+            <div class="tag-row">
+              <span>Java Spring Boot</span><span>FastAPI</span><span>Django</span><span>RESTful APIs</span><span>Swagger / OpenAPI</span><span>gRPC</span><span>Message Broker</span><span>Microservices</span><span>Next.js</span><span>React.js</span><span>TypeScript</span>
+            </div>
+          </div>
 
-                if (headBone) {
-                    if (window.scrollY < 200) {
-                        const maxRot = Math.PI / 6;
-                        headBone.rotation.y = THREE.MathUtils.lerp(headBone.rotation.y, mouse.x * maxRot, interpolation.y);
-                        headBone.rotation.x = THREE.MathUtils.lerp(headBone.rotation.x, -mouse.y - 0.5 * maxRot, interpolation.x);
-                    } else {
-                        headBone.rotation.x = THREE.MathUtils.lerp(headBone.rotation.x, -0.4, 0.03);
-                        headBone.rotation.y = THREE.MathUtils.lerp(headBone.rotation.y, -0.3, 0.03);
-                    }
+          <div class="skill-card reveal">
+            <h4>Embedded, Systems &amp; DevOps</h4>
+            <div class="tag-row">
+              <span>C / C++</span><span>ESP-IDF</span><span>FreeRTOS</span><span>CAN Bus</span><span>OBD-II</span><span>I2C</span><span>LVGL</span><span>Docker</span><span>Linux</span><span>Git / GitHub</span><span>CMake</span><span>Agile Scrum</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-                    if (screenLight && screenLight.material.opacity > 0.9) {
-                        pointLight.intensity = screenLight.material.emissiveIntensity * 20;
-                    } else {
-                        pointLight.intensity = 0;
-                    }
-                }
+    <!-- 05 / Education & Compact Honors -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">05 / ACADEMIC FOUNDATION</span>
+          <h2>Education &amp; Training</h2>
+        </div>
 
-                if (mixer) mixer.update(clock.getDelta());
-                renderer.render(scene, camera);
-            };
-            animate();
+        <div class="edu-grid">
+          <div class="edu-card reveal">
+            <span class="exp-date">July 2022 — November 2026</span>
+            <h3>Ho Chi Minh City University of Technology (HCMUT) — VNUHCM</h3>
+            <p class="exp-org">Bachelor of Computer Science · Ho Chi Minh City, Viet Nam</p>
+            <div class="edu-badges">
+              <span>GPA: 3.3 / 4.0</span>
+              <span>English: TOEIC 705 (IIG Vietnam)</span>
+            </div>
+            <p class="edu-coursework">
+              <strong>Core Coursework:</strong> Data Structures &amp; Algorithms (C/C++, Python), Database Management Systems (SQL, PostgreSQL, MySQL, MSSQL), Machine Learning, Distributed Systems, Object-Oriented Analysis &amp; Design (Java).
+            </p>
+          </div>
 
-            // Default Light Mode
-            const rootEl = document.documentElement;
-            rootEl.classList.add('light-mode');
+          <div class="edu-card reveal">
+            <span class="exp-date">September 2026 — December 2026</span>
+            <h3>VinUniversity (VinUni) — Vingroup AI Talent Program</h3>
+            <p class="exp-org">AI20K Build Phase (Cohort 4) · Ha Noi, Viet Nam</p>
+            <div class="edu-badges">
+              <span>Autonomous Driving &amp; Data-Centric AI</span>
+              <span>Cohort 4 Fellow</span>
+            </div>
+            <p class="edu-coursework">
+              <strong>Focus Areas:</strong> Multi-Sensor Perception (2D/3D LiDAR, DMS/OMS), Active &amp; Coreset Sampling, Human-in-the-Loop (HITL) QA Systems, and Production ML Data Release Governance.
+            </p>
+          </div>
+        </div>
 
-            window.addEventListener("resize", () => {
-                rect = container.getBoundingClientRect();
-                renderer.setSize(rect.width, rect.height);
-                camera.aspect = rect.width / rect.height;
-                camera.updateProjectionMatrix();
-            });
-        }
+        <div class="honor-inline reveal">
+          <span class="honor-label">HONOR</span>
+          <span><strong>Second Place</strong> — Dong Nai Provincial Physics Contest (High School Student Competition)</span>
+        </div>
+      </div>
+    </section>
 
-    </script>
+    <!-- 06 / Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-left">
+            <span class="eyebrow">06 / GET IN TOUCH</span>
+            <h2>Let's Build Intelligent Systems.</h2>
+            <p>
+              Actively seeking <strong>AI / Machine Learning Engineer</strong> or <strong>Data Engineer</strong> roles (Fresher / New Grad) in Ho Chi Minh City, Ha Noi, or Remote — with strong readiness for production Backend &amp; Edge AI integrations.
+            </p>
+            <div class="contact-actions">
+              <a href="mailto:phanngochoa2004@gmail.com" class="btn btn-primary">Send Email</a>
+              <button class="btn btn-secondary" id="copyEmailBtn" data-email="phanngochoa2004@gmail.com">Copy Email</button>
+              <a href="assets/Phan_Ngoc_Hoa_CV.pdf" target="_blank" rel="noopener" class="btn btn-ghost">View PDF CV ↗</a>
+            </div>
+          </div>
+
+          <div class="contact-links">
+            <a href="mailto:phanngochoa2004@gmail.com" class="contact-item">
+              <span class="ci-label">Email</span>
+              <span class="ci-value">phanngochoa2004@gmail.com</span>
+            </a>
+            <a href="https://www.linkedin.com/in/hoaphan2004/" target="_blank" rel="noopener" class="contact-item">
+              <span class="ci-label">LinkedIn</span>
+              <span class="ci-value">linkedin.com/in/hoaphan2004&nbsp;↗</span>
+            </a>
+            <a href="https://github.com/phanngochoa2004" target="_blank" rel="noopener" class="contact-item">
+              <span class="ci-label">GitHub</span>
+              <span class="ci-value">github.com/phanngochoa2004&nbsp;↗</span>
+            </a>
+            <a href="tel:+84339961558" class="contact-item">
+              <span class="ci-label">Phone</span>
+              <span class="ci-value">(+84) 33 996 1558</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#top" class="brand" aria-label="Phan Ngoc Hoa Home">
+          <img src="assets/favicon.svg" alt="PH Logo" class="brand-mark" width="34" height="34" />
+          <div class="brand-text">
+            <span class="brand-name">PHAN NGOC HOA</span>
+            <span class="brand-sub">AI &amp; DATA ENGINEER</span>
+          </div>
+        </a>
+      </div>
+      <p class="footer-copy">© 2026 Phan Ngoc Hoa · Engineered for clarity &amp; speed on GitHub Pages.</p>
+    </div>
+  </footer>
+
+  <!-- Technical Case Study Modal -->
+  <div class="modal-backdrop" id="caseModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-sheet">
+      <div class="modal-header">
+        <div>
+          <span class="eyebrow" id="modalEyebrow">ARCHITECTURE &amp; TRADE-OFFS</span>
+          <h3 id="modalTitle">Project Title</h3>
+        </div>
+        <button class="icon-btn" id="modalClose" aria-label="Close modal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">Email copied to clipboard!</div>
+
+  <script src="app.js"></script>
 </body>
-
 </html>
